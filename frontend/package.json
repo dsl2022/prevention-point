@@ -41,8 +41,8 @@
     "stylelint-scss": "^3.5.4"
   },
   "scripts": {
-    "dev": "parcel public/index.html",
-    "build": "parcel build public/index.html"
+    "dev": "node init && parcel public/index.html",
+    "build": "node init && parcel build public/index.html"
   },
   "husky": {
     "hooks": {
